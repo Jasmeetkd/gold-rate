@@ -2,16 +2,16 @@
   "metal": "gold",
   "rates": {
     "INR": {
-      "ounce": 343461.283,
-      "gram": 11042.537,
-      "tola": 128797.981
+      "ounce": 338435.922,
+      "gram": 10880.968,
+      "tola": 126913.471
     },
     "USD": {
-      "ounce": 3683.784,
-      "gram": 118.436,
-      "tola": 1381.419
+      "ounce": 3659.518,
+      "gram": 117.656,
+      "tola": 1372.319
     }
   },
-  "updated_at": "2026-11-30T01:33:24.229Z",
+  "updated_at": "2026-11-30T10:39:21.668Z",
   "source": "goldprice.today"
 }
